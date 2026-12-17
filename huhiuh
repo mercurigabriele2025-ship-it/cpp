@@ -1,0 +1,13 @@
+#include<iostream>
+using namespace std;
+
+int main() {
+ int l, p, a;
+ cout<<"inserisci la misura del lato"<<endl;
+ cin>>l;
+p=l*4;
+a=l*l ;
+cout<<p<<endl;
+cout<<"l'area del quadrato misura"<< endl;
+cout<<a<< endl;
+}
